@@ -1,15 +1,16 @@
 :root {
   --fairway: #0F3D2E; --fairway-deep: #0A2A20; --gold: #B8975A; --gold-soft: #D9C493;
-  --bg: #F6F1E4; --card: #FCFAF4; --ink: #17261F; --moss: #5E7268; --line: rgba(184,151,90,.35);
+  --bg: #F6F1E4; --card: #FCFAF4; --ink: #17261F; --moss: #4E6158; --line: rgba(184,151,90,.35);
+  --link: #765B27; /* gold dark enough to read on cream (5.7:1); the brushed gold is 2.5:1 */
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0B1F18; --card: #12302A; --ink: #F3EDDD; --moss: #A3B5AA; }
+  :root { --bg: #0B1F18; --card: #12302A; --ink: #F3EDDD; --moss: #A3B5AA; --link: #D9C493; }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink);
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-a { color: var(--gold); }
+a { color: var(--link); }
 h1, h2, h3 { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 500; line-height: 1.2; }
 .topbar { background: var(--fairway-deep); }
 .topbar-in, .wrap, .hero-in, .footer-in { max-width: 860px; margin: 0 auto; padding: 0 16px; }
@@ -47,3 +48,6 @@ details p { color: var(--moss); margin: 10px 0 0; }
 .site-footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 14px; color: var(--moss); }
 .footer-in { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .footer-in nav { display: flex; gap: 16px; }
+.store { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 12px 22px; border-radius: 999px;
+  font-weight: 600; text-decoration: none; background: linear-gradient(180deg, var(--gold-soft), var(--gold)); color: var(--fairway-deep); }
+.store svg { width: 20px; height: 20px; fill: currentColor; }

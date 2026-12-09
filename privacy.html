@@ -18,6 +18,7 @@
       <a href="./">Support</a>
       <a href="./#faq">FAQ</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
     </nav>
   </div>
 </header>
@@ -26,37 +27,40 @@
   <div class="hero-in">
     <span class="eyebrow">Privacy Policy</span>
     <h1>Only what it needs to alert you</h1>
-    <p class="lead">No sign-up, no name, no email address, no location, no ads, no tracking. Effective December 7, 2026.</p>
+    <p class="lead">No sign-up, no name, no ads, no tracking, and your location never leaves your iPhone. Effective December 8, 2026.</p>
   </div>
 </section>
 
 <main class="wrap doc">
   <h2>No account</h2>
-  <p>The first time you open Tee Time Alerts, our server gives the app a random private key, which the app keeps in your iPhone's Keychain. That key is what ties your watches to you. We never ask for your name, email address or phone number.</p>
+  <p>The first time you open Tee Time Alerts, our server gives the app a random private key, which the app keeps in your iPhone's Keychain. That key is what ties your watches to you. We never ask for your name, email address or phone number. (If you add a course booking login, its username, which is usually your email address, is kept with it: see below.)</p>
 
   <h2>What our server keeps</h2>
   <ul>
-    <li><strong>Your watches:</strong> the courses, days, time windows, number of players and holes you choose, so the server can check the tee sheets for you.</li>
+    <li><strong>Your watches:</strong> the courses, days, time windows, number of players, holes and highest price you choose, and the days you booked a round (so those days stop alerting), so the server can check the tee sheets for you.</li>
+    <li><strong>Your quiet hours,</strong> if you turn them on, with your phone's time zone, so night alerts wait for the morning.</li>
+    <li><strong>When you started:</strong> the date the app first connected and the date of your first watch, with no name attached, so we can tell whether new golfers find their way to a first watch.</li>
     <li><strong>Your phone's push-notification token,</strong> issued by Apple, so alerts reach your phone.</li>
-    <li><strong>Alert history and status:</strong> which open tee times were found and alerted, so you aren't alerted twice for the same time.</li>
+    <li><strong>Alert history and status:</strong> which open tee times were found and alerted, and when, so you aren't alerted twice for the same time and can see your alerts in the app.</li>
     <li><strong>Your subscription status:</strong> its expiry date and Apple's transaction ID, which the app and Apple send to the server so it knows to check your watches. Apple handles all payments; we never see your payment details or Apple Account.</li>
-    <li><strong>A course booking login, only if you add one:</strong> the username and password for the course's booking site, stored encrypted and used only to sign in to that site for you, to show resident tee times and your booked rounds. Removing the login in the app's Settings deletes it.</li>
+    <li><strong>A course booking login, only if you add one:</strong> the username (usually your email address) and password for the course's booking site, stored encrypted and used only to sign in to that site for you, to show resident tee times and your booked rounds. Removing the login in the app's Settings deletes it.</li>
   </ul>
+  <p>When you book a round in the app, it sends our server a bare count: which course, and whether an alert led to it. No name, tee time or login goes with it, and it isn't tied to you. It tells us whether alerts turn into rounds played.</p>
 
   <h2>What stays on your iPhone</h2>
-  <p>Your reminder choices, the rounds you book in the app, your favorite courses and the region you pick in Open Times are kept on your iPhone. iOS delivers the reminders from your phone, and our server never sees them. The region, or your favorite courses, are sent only with the app's request for their open times, and aren't stored.</p>
+  <p>Your reminder choices, the rounds you book in the app, your favorite courses and the region you pick in Open Times are kept on your iPhone. If you use "near me" (courses near you, or Open Times by distance), the app asks iOS for your location and uses it on your iPhone only: it's never sent to us or anyone else. iOS delivers the reminders from your phone, and our server never sees them. The region, or your favorite courses, are sent only with the app's request for their open times, and aren't stored.</p>
 
   <h2>Who else is involved</h2>
   <ul>
     <li><strong>Apple</strong> delivers push notifications and handles App Store purchases and subscriptions.</li>
     <li><strong>The courses' booking site</strong> (foreUP): our server reads public tee sheets there, and signs in with your login only if you added one.</li>
-    <li><strong>Open-Meteo</strong> provides weather forecasts. The app asks for the forecast at a course's location; your own location is never used or sent.</li>
+    <li><strong>Open-Meteo</strong> provides weather forecasts. The app asks for the forecast at a course's location; your own location is never sent.</li>
   </ul>
   <p>Like any web server, ours keeps short technical logs of requests, which can include your IP address, for troubleshooting. They are rotated away automatically.</p>
   <p>Our server is hosted by Hetzner. We don't sell or share your information, and the app contains no analytics, advertising or tracking.</p>
 
   <h2>Keeping and deleting it</h2>
-  <p>Watches stay until you delete them or they expire. Deleting a watch in the app removes it from our server. To delete everything we hold for you, email us from the address below and we'll erase it.</p>
+  <p>Watches stay until you delete them or they expire; the alert history keeps your last 300 alerts. Deleting a watch in the app removes it from our server. To delete everything we hold for you at once, open Settings in the app and tap Erase My Data; or email us from the address below and we'll erase it.</p>
 
   <h2>Children</h2>
   <p>Tee Time Alerts is not directed at children under 13, and we don't knowingly collect information from them.</p>
@@ -71,7 +75,7 @@
 <footer class="site-footer">
   <div class="footer-in">
     <span>© 2026 Navneet Kaur</span>
-    <nav aria-label="Footer"><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+    <nav aria-label="Footer"><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
   </div>
 </footer>
 <script src="site.js"></script>
